@@ -1,0 +1,29 @@
+modelo,segmento,mae,rmse,sesgo,n
+Mediana (ingenuo),En enfriamiento,353.9952,714.9615,-244.5041,237
+Mediana (ingenuo),Ocasionales activos,212.941,436.0454,-112.6731,286
+Mediana (ingenuo),Perdidos,107.7579,133.4415,45.0857,189
+Mediana (ingenuo),Recientes y frecuentes,2239.1081,6293.3897,-2216.0317,275
+Línea base: gasto de los últimos 6 meses,En enfriamiento,367.4743,729.2158,-136.7868,237
+Línea base: gasto de los últimos 6 meses,Ocasionales activos,227.9638,401.0905,-22.0373,286
+Línea base: gasto de los últimos 6 meses,Perdidos,45.9233,133.4384,-45.518,189
+Línea base: gasto de los últimos 6 meses,Recientes y frecuentes,1209.1031,2742.2014,-386.1297,275
+Elastic Net,En enfriamiento,336.276,732.9513,-307.5579,237
+Elastic Net,Ocasionales activos,199.9445,450.568,-173.9938,286
+Elastic Net,Perdidos,49.4889,137.6249,-41.0897,189
+Elastic Net,Recientes y frecuentes,1636.2926,5167.7497,-985.4095,275
+Random Forest,En enfriamiento,337.5593,730.6945,-303.679,237
+Random Forest,Ocasionales activos,198.879,448.8512,-173.8464,286
+Random Forest,Perdidos,47.0639,132.7903,-43.5401,189
+Random Forest,Recientes y frecuentes,1510.4557,4920.4048,-1298.6459,275
+XGBoost,En enfriamiento,337.6292,731.9098,-301.6734,237
+XGBoost,Ocasionales activos,197.7832,447.5368,-173.5269,286
+XGBoost,Perdidos,46.9419,133.0341,-43.9196,189
+XGBoost,Recientes y frecuentes,1448.9412,4560.3624,-1262.1343,275
+Dos etapas (XGBoost),En enfriamiento,404.2454,690.3821,-23.3168,237
+Dos etapas (XGBoost),Ocasionales activos,220.2932,403.3232,-31.9846,286
+Dos etapas (XGBoost),Perdidos,70.1442,127.4615,-6.1249,189
+Dos etapas (XGBoost),Recientes y frecuentes,1258.0972,3186.4045,-443.9029,275
+XGBoost + gasto reciente,En enfriamiento,336.5069,731.0181,-302.8735,237
+XGBoost + gasto reciente,Ocasionales activos,198.0095,445.545,-174.8923,286
+XGBoost + gasto reciente,Perdidos,46.8569,132.9894,-43.9825,189
+XGBoost + gasto reciente,Recientes y frecuentes,1389.1165,4058.439,-1145.394,275

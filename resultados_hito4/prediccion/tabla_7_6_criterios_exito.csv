@@ -1,0 +1,8 @@
+Origen,Criterio,Meta,Resultado,Cumple
+Hito 2,Comparación de modelos,≥ 2 modelos con MAE y RMSE en prueba,5 modelos,Sí
+Hito 2,Mejora frente a la línea base del Hito 2,MAE ≥ 10 % menor,MAE 5.0 % mayor,No
+Fase 4,Superación del predictor ingenuo (MAE y RMSE),≥ 20 % menores,MAE 33.7 % menor; RMSE 48.3 % menor,Sí
+Fase 4,R² en escala logarítmica,≥ 0.45,-0.068,No
+Fase 4,Correlación de Spearman,≥ 0.65,0.617,No
+Fase 4,Captura del decil superior,≥ 50 %,60.2 %,Sí
+Fase 4,Reproducibilidad,0 clientes compartidos; semilla 2026,0 compartidos; semilla 2026,Sí

@@ -1,0 +1,3 @@
+Prueba,Estadistico,p
+Shapiro-Wilk (normalidad de residuos),0.981,< 0.001
+Spearman |residuo| vs ajustado (homocedasticidad),0.018,0.259

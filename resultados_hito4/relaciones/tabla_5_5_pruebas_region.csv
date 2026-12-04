@@ -1,0 +1,4 @@
+Prueba,Estadistico,gl,p,Efecto
+Kruskal-Wallis (gasto futuro),28.38,2,< 0.001,épsilon² = 0.006
+Chi-cuadrado (compra futura),16.25,2,< 0.001,V de Cramér = 0.057
+Bartlett (varianzas),1141.29,2,< 0.001,—

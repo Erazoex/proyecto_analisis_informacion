@@ -1,0 +1,9 @@
+tecnica,k,silueta,min_segmento_pct
+k-medias,3,0.278,26.3
+k-medias,4,0.276,18.9
+k-medias,5,0.268,14.4
+k-medias,6,0.274,8.7
+Ward jerárquico,3,0.246,19.7
+Ward jerárquico,4,0.208,14.1
+Ward jerárquico,5,0.226,3.9
+Ward jerárquico,6,0.224,3.9

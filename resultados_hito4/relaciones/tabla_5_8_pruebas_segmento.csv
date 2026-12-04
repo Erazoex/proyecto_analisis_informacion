@@ -1,0 +1,4 @@
+Prueba,Estadistico,gl,p,Efecto,Nota
+Kruskal-Wallis (gasto futuro por segmento),1723.72,3,< 0.001,épsilon² = 0.349,
+Chi-cuadrado (segmento × compra futura),1178.71,3,< 0.001,V de Cramér = 0.489,
+Chi-cuadrado (segmento × región),74.87,6,< 0.001,V de Cramér = 0.087,Esperada mínima 10.4

@@ -1,0 +1,10 @@
+Predictor,Mediana_vuelve,Mediana_no_vuelve,r_biserial,p,Efecto
+Recencia (días),64,217,-0.531,< 0.001,Fuerte
+Frecuencia (facturas),4,2,0.518,< 0.001,Fuerte
+Meses activos,4,1,0.518,< 0.001,Fuerte
+Valor monetario (£),1340.8,393.36,0.516,< 0.001,Fuerte
+Unidades,797,225.5,0.505,< 0.001,Fuerte
+Productos distintos,65,25,0.446,< 0.001,Moderada
+Ticket promedio (£),302.72,230.01,0.236,< 0.001,Débil
+Tasa de cancelación,0.09,0,0.184,< 0.001,Débil
+Antigüedad (días),419,364,0.13,< 0.001,Débil

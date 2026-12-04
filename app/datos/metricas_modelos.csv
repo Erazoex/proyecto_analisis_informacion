@@ -1,0 +1,36 @@
+modelo,tipo,segmento,mae,rmse,r2,r2_log,spearman,captura_top10,sesgo,n
+Mediana (ingenuo),referencia_ingenua,Todos,791.2046,3349.1139,-0.0457,-0.1333,NA,0.2251,-700.1616,987
+Mediana (ingenuo),referencia_ingenua,En enfriamiento,353.9952,714.9615,NA,NA,NA,NA,-244.5041,237
+Mediana (ingenuo),referencia_ingenua,Ocasionales activos,212.941,436.0454,NA,NA,NA,NA,-112.6731,286
+Mediana (ingenuo),referencia_ingenua,Perdidos,107.7579,133.4415,NA,NA,NA,NA,45.0857,189
+Mediana (ingenuo),referencia_ingenua,Recientes y frecuentes,2239.1081,6293.3897,NA,NA,NA,NA,-2216.0317,275
+Línea base: gasto de los últimos 6 meses,referencia_hito2,Todos,499.9716,1507.5998,0.7881,0.1164,0.603,0.5956,-155.5316,987
+Línea base: gasto de los últimos 6 meses,referencia_hito2,En enfriamiento,367.4743,729.2158,NA,NA,NA,NA,-136.7868,237
+Línea base: gasto de los últimos 6 meses,referencia_hito2,Ocasionales activos,227.9638,401.0905,NA,NA,NA,NA,-22.0373,286
+Línea base: gasto de los últimos 6 meses,referencia_hito2,Perdidos,45.9233,133.4384,NA,NA,NA,NA,-45.518,189
+Línea base: gasto de los últimos 6 meses,referencia_hito2,Recientes y frecuentes,1209.1031,2742.2014,NA,NA,NA,NA,-386.1297,275
+Elastic Net,modelo,Todos,604.0683,2762.6492,0.2885,0.38,0.6371,0.5814,-406.694,987
+Elastic Net,modelo,En enfriamiento,336.276,732.9513,NA,NA,NA,NA,-307.5579,237
+Elastic Net,modelo,Ocasionales activos,199.9445,450.568,NA,NA,NA,NA,-173.9938,286
+Elastic Net,modelo,Perdidos,49.4889,137.6249,NA,NA,NA,NA,-41.0897,189
+Elastic Net,modelo,Recientes y frecuentes,1636.2926,5167.7497,NA,NA,NA,NA,-985.4095,275
+Random Forest,modelo,Todos,568.5424,2633.5351,0.3534,0.3932,0.6316,0.6087,-493.4637,987
+Random Forest,modelo,En enfriamiento,337.5593,730.6945,NA,NA,NA,NA,-303.679,237
+Random Forest,modelo,Ocasionales activos,198.879,448.8512,NA,NA,NA,NA,-173.8464,286
+Random Forest,modelo,Perdidos,47.0639,132.7903,NA,NA,NA,NA,-43.5401,189
+Random Forest,modelo,Recientes y frecuentes,1510.4557,4920.4048,NA,NA,NA,NA,-1298.6459,275
+XGBoost,modelo,Todos,551.079,2446.3308,0.4421,0.4062,0.643,0.5875,-482.7893,987
+XGBoost,modelo,En enfriamiento,337.6292,731.9098,NA,NA,NA,NA,-301.6734,237
+XGBoost,modelo,Ocasionales activos,197.7832,447.5368,NA,NA,NA,NA,-173.5269,286
+XGBoost,modelo,Perdidos,46.9419,133.0341,NA,NA,NA,NA,-43.9196,189
+XGBoost,modelo,Recientes y frecuentes,1448.9412,4560.3624,NA,NA,NA,NA,-1262.1343,275
+Dos etapas (XGBoost),modelo,Todos,524.8673,1730.2007,0.7209,-0.0675,0.6166,0.6019,-139.721,987
+Dos etapas (XGBoost),modelo,En enfriamiento,404.2454,690.3821,NA,NA,NA,NA,-23.3168,237
+Dos etapas (XGBoost),modelo,Ocasionales activos,220.2932,403.3232,NA,NA,NA,NA,-31.9846,286
+Dos etapas (XGBoost),modelo,Perdidos,70.1442,127.4615,NA,NA,NA,NA,-6.1249,189
+Dos etapas (XGBoost),modelo,Recientes y frecuentes,1258.0972,3186.4045,NA,NA,NA,NA,-443.9029,275
+XGBoost + gasto reciente,modelo,Todos,534.1903,2185.953,0.5545,0.4036,0.6389,0.5975,-450.9587,987
+XGBoost + gasto reciente,modelo,En enfriamiento,336.5069,731.0181,NA,NA,NA,NA,-302.8735,237
+XGBoost + gasto reciente,modelo,Ocasionales activos,198.0095,445.545,NA,NA,NA,NA,-174.8923,286
+XGBoost + gasto reciente,modelo,Perdidos,46.8569,132.9894,NA,NA,NA,NA,-43.9825,189
+XGBoost + gasto reciente,modelo,Recientes y frecuentes,1389.1165,4058.439,NA,NA,NA,NA,-1145.394,275

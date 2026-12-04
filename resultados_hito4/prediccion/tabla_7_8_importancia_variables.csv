@@ -1,0 +1,11 @@
+Variable,Importancia,Medida
+log_valor,0.4189,Ganancia (XGBoost)
+meses_activos,0.1493,Ganancia (XGBoost)
+log_ticket,0.1281,Ganancia (XGBoost)
+log_unidades,0.0939,Ganancia (XGBoost)
+log_frecuencia,0.0856,Ganancia (XGBoost)
+antiguedad,0.0519,Ganancia (XGBoost)
+recencia,0.0327,Ganancia (XGBoost)
+log_productos,0.0229,Ganancia (XGBoost)
+tasa_cancelacion,0.015,Ganancia (XGBoost)
+region_resto_europa,0.0016,Ganancia (XGBoost)

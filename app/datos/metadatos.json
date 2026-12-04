@@ -1,0 +1,27 @@
+{
+  "provisional": true,
+  "generado": "2026-12-02 23:53",
+  "generado_por": "06_modelos_provisional.R",
+  "ventana_observacion": "2009-12-01 a 2011-05-31",
+  "ventana_prediccion": "2011-06-01 a 2011-11-30",
+  "semilla": 2026,
+  "n_clientes": 4933,
+  "n_entrenamiento": 3946,
+  "n_prueba": 987,
+  "linea_base": "Gasto neto dic-2010 a may-2011 (definición del Hito 2)",
+  "segmentacion": {
+    "tecnica": "k-medias",
+    "k": 4,
+    "silueta": 0.276,
+    "min_segmento_pct": 18.9,
+    "alternativas_comparadas": 8
+  },
+  "n_variables": 13,
+  "clientes_compartidos_train_test": 0,
+  "modelo_elegido": "Dos etapas (XGBoost)",
+  "mejora_mae_vs_base_pct": -5.0,
+  "clasificador_recompra": "XGBoost (etapa 1 del modelo en dos etapas)",
+  "auc_recompra": 0.808,
+  "umbral_riesgo": 0.5,
+  "prediccion": "08_modelo_prediccion.R"
+}

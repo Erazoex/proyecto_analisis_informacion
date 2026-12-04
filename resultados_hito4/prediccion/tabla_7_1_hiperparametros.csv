@@ -1,0 +1,7 @@
+Modelo,Hiperparametros
+Elastic Net,alpha = 0.25; lambda = 0.02006
+Random Forest,500 árboles; mtry = 2; min.node.size = 20
+XGBoost,max_depth = 3; eta = 0.05; nrounds = 150
+Dos etapas: clasificación,max_depth = 3; eta = 0.05; nrounds = 150
+Dos etapas: regresión,max_depth = 3; eta = 0.05; nrounds = 150
+XGBoost + gasto reciente,max_depth = 3; eta = 0.05; nrounds = 150

@@ -1,0 +1,11 @@
+Variable,W,p,Asimetria
+Recencia (días),0.91,< 0.001,0.78
+Frecuencia (facturas),0.363,< 0.001,10.57
+Valor monetario (£),0.138,< 0.001,24.1
+Ticket promedio (£),0.417,< 0.001,6.04
+Unidades,0.129,< 0.001,20.14
+Productos distintos,0.594,< 0.001,6.01
+Antigüedad (días),0.921,< 0.001,-0.53
+Meses activos,0.755,< 0.001,1.87
+Tasa de cancelación,0.736,< 0.001,1.23
+Gasto futuro (£),0.114,< 0.001,24.57

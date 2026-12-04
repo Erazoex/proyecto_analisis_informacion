@@ -1,1 +1,28 @@
 online_retail_ii.rds
+/datos_clientes.rds
+/datos_clientes.csv
+/auditoria_limpieza.csv
+/clientes_entrenamiento.rds
+/clientes_prueba.rds
+/estadisticas_descriptivas.csv
+/estadisticas_gasto_futuro.csv
+/histogramas_variables.png
+/boxplots_variables.png
+/distribucion_gasto_futuro.png
+/resultados_relaciones/
+
+# R y RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Publicación en shinyapps.io (datos de la cuenta personal)
+rsconnect/
+
+# renv (si se adopta; renv.lock sí se versiona)
+renv/library/
+renv/staging/
+
+# Sistema
+.DS_Store

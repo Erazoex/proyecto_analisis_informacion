@@ -1,0 +1,5 @@
+segmento,n,pct_clientes,recencia_mediana,frecuencia_mediana,valor_mediano_gbp,ticket_mediano_gbp,gasto_hist_total_gbp,gasto_predicho_total_gbp,pct_en_riesgo,accion
+Recientes y frecuentes,1294,26.2,28,9,3260.62,352.63,8790362.74,2516592.01,1.7,"Fidelizar: programa VIP, acceso anticipado y prioridad de inventario"
+Ocasionales activos,1522,30.9,92,2,438.92,192.98,796742.85,282009.38,48.8,Desarrollar: venta cruzada y recordatorios para aumentar la frecuencia
+En enfriamiento,1184,24,216,2,938.38,445.28,1439409.8,358364.48,67.5,Retener: campaña de reactivación con incentivo antes de que se pierdan
+Perdidos,933,18.9,370,1,173.66,142.71,159595,37022.87,99.9,Reactivar con bajo costo: correo automático; no invertir presupuesto alto

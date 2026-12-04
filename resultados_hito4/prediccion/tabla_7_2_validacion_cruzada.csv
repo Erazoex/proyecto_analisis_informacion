@@ -1,0 +1,6 @@
+Modelo,MAE_cv,RMSE_cv,Spearman_cv
+Dos etapas (XGBoost),596.879,3626.636,0.609
+XGBoost + gasto reciente,614.527,4099.051,0.629
+XGBoost,636.057,4074.943,0.626
+Random Forest,659.393,4504.866,0.617
+Elastic Net,725.004,5120.426,0.619
