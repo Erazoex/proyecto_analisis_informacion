@@ -150,7 +150,7 @@ datos_clientes <- predictores_compras %>%
     ticket_promedio_gbp = valor_monetario_gbp / frecuencia,
     tasa_cancelacion    = facturas_canceladas / (frecuencia + facturas_canceladas),
     region              = clasificar_region(pais),
-    gasto_futuro_gbp    = pmax(coalesce(gasto_futuro_gbp, 0), 0)
+    gasto_futuro_gbp    = pmax(round(coalesce(gasto_futuro_gbp, 0), 2), 0)
   ) %>%
   select(
     customer_id,
